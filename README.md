@@ -8,6 +8,8 @@ Plataforma web inteligente de planificación de viajes desarrollada con HTML5, C
 
 (Santiago jose alvear bolaño)(santiago_alvear8569@americana.edu.co)
 
+(Kener David Quezada Botello)(kener_quezada9104@americana.edu.co)
+
 ---
 
 ## 📋 Descripción General
